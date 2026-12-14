@@ -1,8 +1,6 @@
 [README.md](https://github.com/user-attachments/files/35806336/README.md)
 # Compact one-dimensional networks for multi-label ECG classification on PTB-XL
 
-Code and result files for the manuscript *"Accuracy, Computational Cost and Explainability of Compact One-Dimensional Networks for Multi-Label ECG Classification: A Repeated-Seed Evaluation on PTB-XL with External Validation"*.
-
 The study compares six compact one-dimensional networks (1D-CNN, dilated 1D-CNN, CNN-BiGRU, 1D-ResNet-S, 1D-ResNet and resnet1d_wang) for five-superclass multi-label classification (NORM, MI, STTC, CD, HYP) on PTB-XL. All models share one training protocol and are trained with 20 random seeds (10 for resnet1d_wang), giving 110 training runs. The evaluation covers two-level bootstrap intervals and equivalence tests, seed ensembles, external validation without retraining, measured CPU and GPU latency, int8 post-training quantization and a quantitative evaluation of Integrated Gradients and occlusion attributions.
 
 ## Repository contents
